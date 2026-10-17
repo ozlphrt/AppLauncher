@@ -37,7 +37,7 @@ async function init() {
     const showcaseSections = document.getElementById('showcaseSections');
 
     try {
-        const configResponse = await fetch('apps.config.json');
+        const configResponse = await fetch(`apps.config.json?t=${Date.now()}`);
         currentConfig = await configResponse.json();
 
         let repos = [];
