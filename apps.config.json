@@ -32,7 +32,8 @@
     "Shikaku",
     "Egg-Theory",
     "aegean-tycoon-v2",
-    "crete-pinball"
+    "crete-pinball",
+    "PartiCube"
   ],
   "hiddenApps": [
     "git-remote-add-origin-https-github.com-ozlphrt-aplica",
@@ -255,6 +256,13 @@
       "demoUrl": "https://ozlphrt.github.io/crete-pinball/",
       "description": "Crete-themed arcade pinball game",
       "screenshot": "screenshots/CretePinball.png"
+    },
+    "PartiCube": {
+      "name": "PartiCube",
+      "category": "simulations",
+      "demoUrl": "https://ozlphrt.github.io/PartiCube/",
+      "description": "Real-time 3D multi-species particle cellular automata on a glass cube in WebGL",
+      "screenshot": "screenshots/Particube.png"
     },
     "bayk-partnership-dev": {
       "screenshot": "screenshots/bayk-partnership-dev.png"
