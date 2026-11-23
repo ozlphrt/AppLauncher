@@ -33,7 +33,8 @@
     "Egg-Theory",
     "aegean-tycoon-v2",
     "crete-pinball",
-    "PartiCube"
+    "PartiCube",
+    "Fractal-v2"
   ],
   "hiddenApps": [
     "git-remote-add-origin-https-github.com-ozlphrt-aplica",
@@ -263,6 +264,13 @@
       "demoUrl": "https://ozlphrt.github.io/PartiCube/",
       "description": "Real-time 3D multi-species particle cellular automata on a glass cube in WebGL",
       "screenshot": "screenshots/Particube.png"
+    },
+    "Fractal-v2": {
+      "name": "Fractal Studio v2",
+      "category": "simulations",
+      "demoUrl": "https://ozlphrt.github.io/Fractal-v2/",
+      "description": "WebGL2 raymarching studio with 20 fractal formulas, material & lighting editor, keyframe loops and an auto-play tour",
+      "screenshot": "screenshots/fractals v2.png"
     },
     "bayk-partnership-dev": {
       "screenshot": "screenshots/bayk-partnership-dev.png"
