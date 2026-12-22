@@ -39,7 +39,8 @@
     "WhoPaid",
     "all-cards-on-the-table",
     "Morsefy",
-    "aplica-v2"
+    "aplica-v2",
+    "LookUp"
   ],
   "hiddenApps": [
     "git-remote-add-origin-https-github.com-ozlphrt-aplica",
@@ -341,6 +342,13 @@
       "demoUrl": "https://ozlphrt.github.io/tabify/",
       "description": "Bass Guitar AI Tab Workbench",
       "screenshot": "screenshots/tabify.png"
+    },
+    "LookUp": {
+      "name": "LookUp",
+      "category": "apps",
+      "demoUrl": "https://ozlphrt.github.io/LookUp/",
+      "description": "LookUp tracks nearby aircraft in real time on a custom-styled terrain map and surfaces live airport arrival/departure boards",
+      "screenshot": "screenshots/LookUp.png"
     }
   }
 }
