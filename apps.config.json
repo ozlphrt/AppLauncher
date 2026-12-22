@@ -38,7 +38,8 @@
     "WhoPaid",
     "all-cards-on-the-table",
     "Morsefy",
-    "aplica-v2"
+    "aplica-v2",
+    "tabify"
   ],
   "hiddenApps": [
     "git-remote-add-origin-https-github.com-ozlphrt-aplica",
@@ -333,6 +334,13 @@
       "demoUrl": "https://ozlphrt.github.io/Sunlight/",
       "description": "Interactive 3D solar and lunar exposure simulator on a 3D Earth globe with side-by-side city comparison.",
       "screenshot": "screenshots/Sunlight.png"
+    },
+    "tabify": {
+      "name": "Tabify",
+      "category": "simulations",
+      "demoUrl": "https://ozlphrt.github.io/tabify/",
+      "description": "Bass Guitar AI Tab Workbench",
+      "screenshot": "screenshots/tabify.png"
     }
   }
 }
