@@ -337,7 +337,7 @@
     },
     "tabify": {
       "name": "Tabify",
-      "category": "simulations",
+      "category": "apps",
       "demoUrl": "https://ozlphrt.github.io/tabify/",
       "description": "Bass Guitar AI Tab Workbench",
       "screenshot": "screenshots/tabify.png"
