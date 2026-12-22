@@ -37,7 +37,8 @@
     "Fractal-v2",
     "fretomize",
     "BoatShare",
-    "Zirt"
+    "Zirt",
+    "Sunlight"
   ],
   "hiddenApps": [
     "git-remote-add-origin-https-github.com-ozlphrt-aplica",
@@ -325,6 +326,13 @@
     },
     "Xudoku": {
       "screenshot": "screenshots/xudoku.png"
+    },
+    "Sunlight": {
+      "name": "Sunlight",
+      "category": "simulations",
+      "demoUrl": "https://ozlphrt.github.io/Sunlight/",
+      "description": "Interactive 3D solar and lunar exposure simulator on a 3D Earth globe with side-by-side city comparison.",
+      "screenshot": "screenshots/Sunlight.png"
     }
   }
 }
